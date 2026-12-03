@@ -1,0 +1,179 @@
+@import url('data:text/css,'); 
+:root{--bg:#080d18;--panel:#101a2a;--panel2:#0c1422;--line:#26374c;--text:#e8f1fc;--muted:#8fa4bb;--cyan:#55e5f5;--red:#ff4d61;--accent:#55e5f5;--scale:1}
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}button,input,textarea,select{font:inherit}button{cursor:pointer;color:inherit}button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--accent);outline-offset:2px}.hidden{display:none!important}
+.desktop{height:100%;min-height:500px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 70% 42%,#14253b 0%,#0a1220 43%,#060a12 100%)}.wallpaper-grid{position:absolute;inset:0;pointer-events:none;opacity:.2;background:linear-gradient(transparent 95%,#35506b 96%),linear-gradient(90deg,transparent 95%,#35506b 96%);background-size:42px 42px;mask-image:linear-gradient(90deg,transparent,#000 60%)}.desktop:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(110deg,transparent 35%,#55e5f507 60%,transparent 75%)}
+.topbar{height:62px;position:relative;z-index:5;display:flex;align-items:center;justify-content:space-between;padding:0 30px;border-bottom:1px solid #26374c99;background:#080e19c9;backdrop-filter:blur(14px)}.brand{display:flex;align-items:center;gap:12px;font-size:12px;font-weight:800;letter-spacing:.16em}.brand small{display:block;color:var(--muted);font-size:9px;letter-spacing:.23em;margin-top:3px}.brand-mark{display:grid;place-items:center;width:34px;height:34px;border:1px solid var(--accent);color:var(--accent);font-size:12px;font-weight:900;letter-spacing:-.08em;clip-path:polygon(0 0,100% 0,100% 75%,75% 100%,0 100%)}.top-status{font:10px ui-monospace,monospace;letter-spacing:.12em;color:#a8bbce;display:flex;align-items:center;gap:10px}.status-dot{width:6px;height:6px;border-radius:50%;background:#64f7b4;box-shadow:0 0 10px #64f7b4}.top-divider{color:#3e536b}.icon-button{border:1px solid var(--line);background:#101a2a;color:var(--accent);width:34px;height:34px;border-radius:4px}
+.dashboard{position:relative;z-index:1;height:calc(100% - 122px);max-height:1100px;padding:22px 30px;display:grid;grid-template-columns:minmax(0,1.55fr) minmax(260px,.8fr);grid-template-rows:minmax(300px,1.2fr) minmax(140px,.55fr);gap:16px;max-width:1920px;margin:auto}.panel{position:relative;background:linear-gradient(145deg,#111d2eeb,#0b1320f2);border:1px solid var(--line);border-radius:5px;overflow:hidden;box-shadow:0 14px 50px #0002}.panel:before{content:"";position:absolute;top:0;left:0;width:48px;height:2px;background:var(--accent)}.panel-label{display:flex;justify-content:space-between;align-items:center;color:#a8bed2;font:10px ui-monospace,monospace;letter-spacing:.13em}.panel-label>span:last-child{color:#607990}.live-tag{color:#75f6bd!important}.hero-panel{grid-row:1;min-height:0;padding:24px 26px}.hero-copy{position:relative;z-index:2;margin-top:36px;max-width:48%}.eyebrow{font:10px ui-monospace,monospace;color:var(--accent);letter-spacing:.15em;text-transform:uppercase}.hero-copy h1{font-size:clamp(42px,5.2vw,88px);line-height:.86;letter-spacing:-.07em;margin:15px 0 18px;font-weight:900}.hero-copy h1 em{font-style:normal;color:var(--accent);text-shadow:0 0 28px #55e5f533}.hero-sub{font-size:13px;color:#91a7bc;line-height:1.6;max-width:280px}.primary{border:1px solid var(--accent);background:#55e5f511;color:var(--accent);padding:12px 15px;font:10px ui-monospace,monospace;letter-spacing:.1em;margin-top:18px;transition:.2s}.primary:hover{background:var(--accent);color:#06111b;box-shadow:0 0 24px #55e5f533}.primary span{margin-left:20px}.mecha-art{position:absolute;right:5%;bottom:0;width:48%;height:90%;opacity:.95;filter:drop-shadow(0 0 25px #55b9ef15)}.mecha-halo{position:absolute;width:85%;aspect-ratio:1;border:1px solid #426b8a55;border-radius:50%;right:0;top:8%;background:repeating-conic-gradient(from 5deg,#55e5f511 0deg 1deg,transparent 1deg 15deg);mask-image:radial-gradient(transparent 45%,#000 46%,#000 47%,transparent 48%)}.mecha-head{position:absolute;top:14%;left:43%;width:24%;height:19%;background:linear-gradient(135deg,#e4edf5,#7f9db6 55%,#263b52);clip-path:polygon(25% 0,75% 0,100% 58%,68% 100%,32% 100%,0 58%);border:1px solid #a6d8ef}.mecha-head:before,.mecha-head:after{content:"";position:absolute;top:38%;width:36%;height:5px;background:#ff5369;box-shadow:0 0 10px #ff5369}.mecha-head:before{left:10%}.mecha-head:after{right:10%}.mecha-body{position:absolute;top:31%;left:31%;width:49%;height:40%;background:linear-gradient(100deg,#213a53,#d5e1eb 40%,#627f9a 70%,#1b2b40);clip-path:polygon(25% 0,75% 0,100% 24%,83% 100%,17% 100%,0 24%)}.mecha-body:after{content:"";position:absolute;inset:18% 30%;background:linear-gradient(#ff4d61,#7c1e36);clip-path:polygon(50% 0,100% 100%,0 100%);opacity:.85}.mecha-shoulder{position:absolute;top:34%;width:31%;height:24%;background:linear-gradient(135deg,#d8e3ed,#536f89 65%,#1a2b3f);clip-path:polygon(18% 0,100% 15%,82% 100%,0 72%)}.mecha-shoulder.left{left:8%;transform:rotate(-8deg)}.mecha-shoulder.right{right:0;transform:scaleX(-1) rotate(-8deg)}.mecha-leg{position:absolute;top:66%;height:32%;width:23%;background:linear-gradient(90deg,#1c3047,#a6bacb 45%,#2a415a);clip-path:polygon(12% 0,90% 0,100% 100%,0 100%)}.mecha-leg.left{left:31%;transform:rotate(4deg)}.mecha-leg.right{left:57%;transform:rotate(-4deg)}.mecha-eye{position:absolute;top:23%;left:50%;width:8%;height:3px;background:#ff596e;box-shadow:0 0 14px #ff596e}
+.hero-footer{position:absolute;bottom:15px;left:26px;right:26px;display:flex;justify-content:space-between;color:#5d7891;font:9px ui-monospace,monospace;letter-spacing:.12em}
+.side-stack{display:grid;grid-template-rows:.75fr 1.25fr;gap:16px;min-height:0}.clock-panel,.radar-panel{padding:20px}.clock{font-size:clamp(34px,4vw,58px);font-weight:300;letter-spacing:-.06em;margin-top:12px;font-variant-numeric:tabular-nums}.date{font-size:11px;color:var(--muted);margin-top:3px}.clock-rule{height:2px;background:#26384b;margin:16px 0 10px}.clock-rule span{display:block;width:45%;height:100%;background:var(--accent)}.clock-foot,.radar-foot{display:flex;justify-content:space-between;font:9px ui-monospace,monospace;color:#6e879e;letter-spacing:.1em}.radar{position:relative;width:min(190px,70%);aspect-ratio:1;margin:10px auto 8px;border:1px solid #2e536c;border-radius:50%;background:linear-gradient(90deg,transparent 49.5%,#2c526a 50%,transparent 50.5%),linear-gradient(transparent 49.5%,#2c526a 50%,transparent 50.5%),radial-gradient(circle,#153044 0%,#0b1725 70%);overflow:hidden}.radar-ring{position:absolute;border:1px solid #2e536c66;border-radius:50%;inset:18%}.r2{inset:36%}.r3{inset:5%}.radar-sweep{position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 0deg,transparent 0deg,#55e5f544 50deg,transparent 75deg);animation:spin 5s linear infinite}.blip{position:absolute;width:5px;height:5px;border-radius:50%;background:#70f5c3;box-shadow:0 0 9px #70f5c3}.b1{left:64%;top:28%}.b2{left:34%;top:63%;background:#ff5369;box-shadow:0 0 9px #ff5369}.b3{left:73%;top:70%}.radar-foot{font-size:8px}
+.telemetry-panel{grid-column:1;grid-row:2;padding:20px 24px}.telemetry-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:20px}.telemetry-grid>div{border-left:1px solid #2a3d52;padding-left:12px;min-width:0}.metric-name{display:block;color:#6f8ba5;font:9px ui-monospace,monospace;letter-spacing:.12em}.telemetry-grid strong{display:block;font-size:17px;font-weight:600;margin:7px 0 3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.telemetry-grid small{display:block;color:#71879c;font-size:9px}
+.launch-panel{grid-column:2;grid-row:2;padding:20px 22px}.launch-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:16px}.app-tile{min-width:0;text-align:left;background:#142236;border:1px solid #293e54;border-radius:3px;padding:10px 11px;transition:.18s}.app-tile:hover{border-color:var(--accent);transform:translateY(-2px);background:#1a3046}.tile-icon{display:block;color:var(--accent);font-size:19px;margin-bottom:7px}.app-tile b{display:block;font-size:10px}.app-tile small{display:block;color:#8298ad;font-size:9px;margin-top:3px;white-space:nowrap}
+.taskbar{height:60px;position:absolute;bottom:0;left:0;right:0;z-index:20;display:flex;align-items:center;gap:14px;padding:0 24px;background:#080e19e8;border-top:1px solid #26374c;backdrop-filter:blur(16px)}.start-button{display:flex;align-items:center;gap:9px;background:transparent;border:0;font:10px ui-monospace,monospace;letter-spacing:.12em;color:var(--accent)}.start-button .brand-mark{width:29px;height:29px}.task-items{display:flex;gap:5px;flex:1}.task-app{border:0;border-bottom:2px solid var(--accent);background:#142236;padding:9px 13px;font-size:10px;color:#b9cce0}.task-app.active{background:#1c344a}.task-right{display:flex;gap:16px;color:#91a8bd;font:10px ui-monospace,monospace}.task-indicator{color:#69eab3}
+.start-menu{position:absolute;z-index:30;bottom:68px;left:24px;width:270px;padding:18px;background:#0c1625f5;border:1px solid #334b63;box-shadow:0 18px 60px #0008;backdrop-filter:blur(16px)}.start-heading{font:11px ui-monospace,monospace;letter-spacing:.1em;color:var(--accent);padding-bottom:14px;border-bottom:1px solid var(--line)}.start-heading small{display:block;color:#70869c;margin-top:5px;font-size:9px}.start-list{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin-top:12px}.start-list button{display:flex;align-items:center;gap:10px;text-align:left;border:0;background:#132136;padding:12px 10px;color:var(--accent)}.start-list button span{color:#d7e5f2;font-size:11px}.start-list button:hover{background:#20364d}
+.window{position:absolute;z-index:10;left:15%;top:12%;width:min(650px,75vw);height:min(470px,68vh);min-width:300px;min-height:220px;resize:both;overflow:hidden;background:#0c1624f7;border:1px solid #3a526b;box-shadow:0 20px 70px #0009;display:flex;flex-direction:column}.window.maximized{left:10px!important;top:72px!important;width:calc(100% - 20px)!important;height:calc(100% - 142px)!important;resize:none}.window-titlebar{height:38px;flex-shrink:0;display:flex;align-items:center;justify-content:space-between;background:#142338;border-bottom:1px solid #33485d;padding:0 10px;cursor:move;font:10px ui-monospace,monospace;letter-spacing:.08em}.window-controls{display:flex;gap:5px}.window-controls button{width:25px;height:23px;background:#1c3045;border:1px solid #3b5268;color:#a9bfd3}.window-controls button.close{color:#ff7180}.window-content{padding:16px;overflow:auto;flex:1;color:#d5e3ef;font-size:13px}.window-content input,.window-content textarea,.window-content select{background:#08111d;border:1px solid #33485d;color:#e5f2fc;padding:9px;width:100%}.window-content textarea{height:calc(100% - 58px);resize:none;line-height:1.6}.window-content .action-row{display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap}.window-content button{background:#172a40;border:1px solid #3a536c;padding:8px 12px;color:var(--accent);font-size:11px}.window-content button:hover{border-color:var(--accent)}.file-list{display:grid;gap:7px}.file-item{padding:12px;border:1px solid #263b50;background:#111f31;text-align:left;color:#dbe9f5!important}.calc{max-width:320px}.calc-display{font-size:28px;text-align:right;padding:15px;background:#07101b;border:1px solid #30465c;margin-bottom:10px;min-height:60px;overflow:auto}.calc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}.calc-grid button{padding:15px 4px;font-size:15px}.media-preview{width:100%;max-height:65%;background:#05080c}.image-preview{max-width:100%;max-height:calc(100% - 45px);display:block;margin:auto;object-fit:contain}.notice{color:#90a6ba;font-size:12px;line-height:1.6}.game-row{display:flex;gap:10px;align-items:center;justify-content:space-between;padding:12px;border-bottom:1px solid var(--line)}.game-row input{max-width:55%}
+.boot-screen{position:fixed;inset:0;z-index:100;background:radial-gradient(ellipse at 50% 40%,#142941,#050912 72%);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}.boot-mark{font-size:clamp(60px,12vw,130px);font-weight:950;letter-spacing:-.1em;color:#eaf5ff;text-shadow:0 0 30px #55e5f544}.boot-mark span{color:var(--accent);font-size:.45em;letter-spacing:.02em;margin-left:12px}.boot-kicker{font:10px ui-monospace,monospace;letter-spacing:.25em;color:#8ba8c2;margin:14px}.boot-line{width:min(330px,65vw);height:2px;background:#20364b;margin:18px}.boot-line i{display:block;width:0;height:100%;background:var(--accent);box-shadow:0 0 12px var(--accent);animation:load 2.3s ease forwards}.boot-screen #boot-status{font:10px ui-monospace,monospace;color:#6f8ba5;letter-spacing:.1em}.boot-screen .primary{margin-top:24px}
+@keyframes spin{to{transform:rotate(360deg)}}@keyframes load{to{width:100%}}
+@media(min-width:2200px){.dashboard{max-width:2400px;padding:38px;gap:24px}.topbar{height:78px;padding:0 40px}.taskbar{height:74px;padding:0 38px}.dashboard{height:calc(100% - 152px)}.hero-panel,.clock-panel,.radar-panel,.telemetry-panel,.launch-panel{padding:30px}.hero-copy{margin-top:55px}.window.maximized{top:88px!important;height:calc(100% - 176px)!important}}
+@media(max-width:900px){.topbar{padding:0 14px}.top-status{display:none}.dashboard{height:calc(100% - 112px);padding:12px;grid-template-columns:1fr 1fr;grid-template-rows:minmax(270px,1fr) auto;gap:10px}.hero-panel{grid-column:1/3}.side-stack{grid-column:1/3;grid-row:2;grid-template-columns:1fr 1fr;grid-template-rows:150px}.telemetry-panel{grid-column:1/3;grid-row:3}.launch-panel{grid-column:1/3;grid-row:4}.dashboard{overflow:auto}.telemetry-grid{grid-template-columns:repeat(2,1fr)}.launch-grid{grid-template-columns:repeat(3,1fr)}.taskbar{height:52px;padding:0 10px}.task-right{gap:8px}.hero-copy{max-width:55%}.mecha-art{width:48%;right:0}}
+@media(max-width:520px){.dashboard{display:block;padding:10px;overflow:auto;height:calc(100% - 112px)}.hero-panel{height:320px;margin-bottom:10px}.side-stack{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:160px;margin-bottom:10px;gap:10px}.clock-panel,.radar-panel{padding:12px}.clock{font-size:30px}.radar{width:110px}.telemetry-panel,.launch-panel{margin-bottom:10px;padding:14px}.launch-grid{grid-template-columns:repeat(2,1fr)}.hero-copy{max-width:58%;margin-top:28px}.hero-copy h1{font-size:42px}.hero-sub{font-size:11px}.mecha-art{width:52%;right:-6%}.hero-footer{left:14px;right:14px}.task-indicator{display:none}.taskbar{gap:6px}.start-button{font-size:9px}.task-app{padding:8px}.window{left:4%!important;top:10%!important;width:92%!important;height:75%!important;min-width:0}.window.maximized{left:5px!important;top:60px!important;width:calc(100% - 10px)!important;height:calc(100% - 120px)!important}}
+
+(() => {
+"use strict";
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const BUILD=document.querySelector('meta[name="build"]')?.content||"2026-12-03.1";
+const apps={
+ files:["File Deck","Choose local files to view or drag files into this window."],
+ notes:["Text Editor","Create and edit text files."],calculator:["Calculator","A basic calculator."],
+ images:["Image Viewer","Open images, zoom, and rotate."],media:["Media Bay","Play local audio and video."],
+ pdf:["PDF Reader","Open local PDF documents."],games:["Game Dock","Launch browser games hosted on the web."],
+ settings:["Appearance","Customize the desktop."]
+};
+let z=20,winCount=0,dirty=false,chosenFiles=[];
+const boot=$("#boot"),desktop=$("#desktop"),windows=$("#windows"),startMenu=$("#start-menu");
+setTimeout(()=>{$("#boot-status").textContent="Systems ready // awaiting operator";$("#boot-enter").classList.remove("hidden")},2450);
+$("#boot-enter").addEventListener("click",()=>{boot.classList.add("hidden");desktop.classList.remove("hidden");});
+function clock(){const d=new Date();const time=d.toLocaleTimeString([], {hour:"2-digit",minute:"2-digit"});$("#clock").textContent=time;$("#task-clock").textContent=time;$("#date").textContent=d.toLocaleDateString([], {weekday:"long",month:"long",day:"numeric",year:"numeric"});$("#top-date").textContent=d.toLocaleDateString([], {month:"short",day:"2-digit"});}
+clock();setInterval(clock,1000);
+$("#platform").textContent=navigator.userAgent.includes("CrOS")?"ChromeOS":navigator.userAgent.includes("Win")?"Windows":"Web browser";
+function telemetry(){ $("#resolution").textContent=`${innerWidth} × ${innerHeight}`;const m=performance.memory;$("#memory").textContent=m?`${Math.round(m.usedJSHeapSize/1048576)} MB`:"Not exposed";}
+telemetry();addEventListener("resize",telemetry);
+function openApp(name){if(!apps[name])return;startMenu.classList.add("hidden");const id=`w${++winCount}`;const win=document.createElement("section");win.className="window";win.dataset.app=name;win.style.zIndex=++z;win.style.left=`${Math.min(15+winCount*3,35)}%`;win.style.top=`${Math.min(12+winCount*2,28)}%`;win.innerHTML=`<div class="window-titlebar"><span>${apps[name][0].toUpperCase()} // MODULE</span><div class="window-controls"><button data-act="min" title="Minimize">—</button><button data-act="max" title="Maximize">□</button><button class="close" data-act="close" title="Close">×</button></div></div><div class="window-content">${contentFor(name,id)}</div>`;
+windows.append(win);wireWindow(win);addTask(id,apps[name][0],win);win.addEventListener("pointerdown",()=>{win.style.zIndex=++z;$$(".task-app").forEach(x=>x.classList.toggle("active",x.dataset.win===id));});}
+function contentFor(name,id){
+if(name==="files")return `<div class="action-row"><button data-file-open>Choose files</button><span class="notice">You control which files are selected.</span></div><div class="file-list" data-file-list><p class="notice">No files selected yet. You can also drag files into this window.</p></div>`;
+if(name==="notes")return `<div class="action-row"><button data-new>New</button><button data-save>Save as…</button><button data-open-text>Open text file</button><span class="notice" data-save-status>Unsaved document</span></div><input data-filename value="untitled.txt" aria-label="Filename" style="margin-bottom:8px"><textarea data-editor placeholder="Write something…"></textarea>`;
+if(name==="calculator")return `<div class="calc"><div class="calc-display" data-display>0</div><div class="calc-grid">${["7","8","9","÷","4","5","6","×","1","2","3","−","0",".","C","+","(",")","⌫","="].map(k=>`<button data-key="${k}">${k}</button>`).join("")}</div></div>`;
+if(name==="images")return `<div class="action-row"><button data-file-open>Choose image</button><button data-rotate>Rotate ↻</button><button data-zoom="in">Zoom +</button><button data-zoom="out">Zoom −</button></div><div data-image-area class="notice">Select an image file to view it.</div>`;
+if(name==="media")return `<div class="action-row"><button data-file-open>Choose audio/video</button></div><div data-media-area class="notice">Select a local media file. Playback stays in your browser.</div>`;
+if(name==="pdf")return `<div class="action-row"><button data-file-open>Choose PDF</button></div><div data-pdf-area class="notice">Select a PDF document to display it here, if your browser supports PDF viewing.</div>`;
+if(name==="games")return `<p class="notice">Add a browser game URL. Only launch games and sites you trust; school network policies still apply.</p><div class="game-row"><input data-game-name placeholder="Game name"><input data-game-url placeholder="https://…"><button data-add-game>Add</button></div><div data-game-list class="file-list"></div>`;
+if(name==="settings")return `<div class="file-list"><label>Accent color <input data-accent type="color" value="#55e5f5"></label><label>Wallpaper tone <select data-tone><option value="blue">Deep blue</option><option value="red">Iron red</option><option value="purple">Violet</option></select></label><button data-reset-theme>Reset appearance</button><p class="notice">Preferences are stored in this browser on this device.</p></div>`;
+return `<p class="notice">${apps[name][1]}</p>`;
+}
+function addTask(id,label,win){const b=document.createElement("button");b.className="task-app active";b.dataset.win=id;b.textContent=label;b.onclick=()=>{if(win.classList.contains("hidden")){win.classList.remove("hidden");win.style.zIndex=++z}else{win.classList.add("hidden")}};$("#task-items").append(b);}
+function wireWindow(win){
+const title=win.querySelector(".window-titlebar");let drag=null;
+title.addEventListener("pointerdown",e=>{if(e.target.closest("button")||win.classList.contains("maximized"))return;drag={x:e.clientX-win.offsetLeft,y:e.clientY-win.offsetTop};title.setPointerCapture(e.pointerId);});
+title.addEventListener("pointermove",e=>{if(drag){win.style.left=Math.max(0,Math.min(innerWidth-win.offsetWidth,e.clientX-drag.x))+"px";win.style.top=Math.max(60,Math.min(innerHeight-win.offsetHeight-60,e.clientY-drag.y))+"px";}});
+title.addEventListener("pointerup",()=>drag=null);
+win.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const act=b.dataset.act;if(act==="close"){win.remove();$$(".task-app").find(x=>x.dataset.win===win.dataset.id)?.remove();}if(act==="min"){win.classList.add("hidden")}if(act==="max"){win.classList.toggle("maximized");}});
+const c=win.querySelector(".window-content"),app=win.dataset.app;
+if(app==="files"||app==="images"||app==="media"||app==="pdf"){const input=$("#file-input");c.querySelector("[data-file-open]").onclick=()=>{input.accept=app==="images"?"image/*":app==="media"?"audio/*,video/*":app==="pdf"?".pdf":"*/*";input.multiple=app==="files";input.click()};input.onchange=()=>{chosenFiles=[...input.files];showFiles(c,app,chosenFiles);input.value=""};win.addEventListener("dragover",e=>{e.preventDefault()});win.addEventListener("drop",e=>{e.preventDefault();chosenFiles=[...e.dataTransfer.files];showFiles(c,app,chosenFiles)});}
+if(app==="notes"){const editor=c.querySelector("[data-editor]");editor.oninput=()=>{dirty=true;c.querySelector("[data-save-status]").textContent="Unsaved changes"};c.querySelector("[data-new]").onclick=()=>{if(dirty&&!confirm("Discard unsaved changes?"))return;editor.value="";c.querySelector("[data-filename]").value="untitled.txt";dirty=false};c.querySelector("[data-save]").onclick=()=>saveText(c);c.querySelector("[data-open-text]").onclick=()=>{const inp=document.createElement("input");inp.type="file";inp.accept=".txt,.md,.json,.html,.css,.js,.csv";inp.onchange=()=>{const f=inp.files[0];if(f){const r=new FileReader();r.onload=()=>{editor.value=r.result;c.querySelector("[data-filename]").value=f.name;dirty=false;c.querySelector("[data-save-status]").textContent="Opened"};r.readAsText(f)}};inp.click()};}
+if(app==="calculator"){let expr="";const display=c.querySelector("[data-display]");c.querySelectorAll("[data-key]").forEach(b=>b.onclick=()=>{const k=b.dataset.key;if(k==="C")expr="";else if(k==="⌫")expr=expr.slice(0,-1);else if(k==="="){try{if(!/^[0-9+*/().\\s-]+$/.test(expr))throw 0;expr=String(Function('"use strict";return ('+expr+')')());if(!Number.isFinite(Number(expr)))throw 0}catch{expr="Error"}}else expr+=({"÷":"/","×":"*","−":"-"}[k]||k);display.textContent=expr||"0";});}
+if(app==="images"){let scale=1,rotation=0;const area=c.querySelector("[data-image-area]");c.querySelector("[data-rotate]").onclick=()=>{rotation+=90;const img=area.querySelector("img");if(img)img.style.transform=`rotate(${rotation}deg) scale(${scale})`};c.querySelectorAll("[data-zoom]").forEach(b=>b.onclick=()=>{scale=Math.max(.2,Math.min(4,scale+(b.dataset.zoom==="in"?.2:-.2)));const img=area.querySelector("img");if(img)img.style.transform=`rotate(${rotation}deg) scale(${scale})`});}
+if(app==="games"){const list=c.querySelector("[data-game-list]");c.querySelector("[data-add-game]").onclick=()=>{const n=c.querySelector("[data-game-name]").value.trim(),u=c.querySelector("[data-game-url]").value.trim();try{const url=new URL(u);if(!["http:","https:"].includes(url.protocol)||!n)throw 0;const row=document.createElement("div");row.className="game-row";const label=document.createElement("span");label.textContent=n;const launch=document.createElement("button");launch.textContent="Launch ↗";launch.onclick=()=>open(url.href,"_blank","noopener,noreferrer");row.append(label,launch);list.append(row);c.querySelector("[data-game-name]").value="";c.querySelector("[data-game-url]").value="";}catch{alert("Enter a name and a valid http or https URL.")}};}
+if(app==="settings"){const accent=c.querySelector("[data-accent]"),tone=c.querySelector("[data-tone]");accent.oninput=()=>{document.documentElement.style.setProperty("--accent",accent.value);localStorage.setItem("io-accent",accent.value)};tone.onchange=()=>{document.querySelector(".desktop").style.background=tone.value==="red"?"radial-gradient(ellipse at 70% 42%,#351725,#0a101b 65%)":tone.value==="purple"?"radial-gradient(ellipse at 70% 42%,#251b3b,#0a101b 65%)":"";localStorage.setItem("io-tone",tone.value)};c.querySelector("[data-reset-theme]").onclick=()=>{localStorage.removeItem("io-accent");localStorage.removeItem("io-tone");location.reload()};}
+}
+function showFiles(c,app,files){const list=c.querySelector("[data-file-list]");if(list){list.replaceChildren();files.forEach(f=>{const b=document.createElement("button");b.className="file-item";b.textContent=`${f.name} · ${Math.max(1,Math.round(f.size/1024))} KB`;b.onclick=()=>openFile(f);list.append(b)});if(!files.length)list.textContent="No files selected.";return}const f=files[0];if(!f)return;const url=URL.createObjectURL(f);if(app==="images"){const area=c.querySelector("[data-image-area]");area.innerHTML="";const img=document.createElement("img");img.className="image-preview";img.src=url;img.alt=f.name;area.append(img)}else if(app==="media"){const area=c.querySelector("[data-media-area]");area.innerHTML="";const media=document.createElement(f.type.startsWith("audio/")?"audio":"video");media.className="media-preview";media.controls=true;media.src=url;area.append(media)}else if(app==="pdf"){const area=c.querySelector("[data-pdf-area]");area.innerHTML="";const frame=document.createElement("iframe");frame.src=url;frame.title=f.name;frame.style="width:100%;height:100%;min-height:300px;border:0";area.append(frame)}}
+function openFile(f){const ext=f.name.split(".").pop().toLowerCase();const app=f.type.startsWith("image/")?"images":f.type.startsWith("audio/")||f.type.startsWith("video/")?"media":ext==="pdf"?"pdf":"notes";openApp(app);const r=new FileReader();if(app==="notes")r.onload=()=>{const w=$$(".window").filter(x=>x.dataset.app==="notes").at(-1);if(w){w.querySelector("[data-editor]").value=r.result;w.querySelector("[data-filename]").value=f.name}};if(app==="notes")r.readAsText(f);else showFiles($$(".window").filter(x=>x.dataset.app===app).at(-1).querySelector(".window-content"),app,[f]);}
+function saveText(c){const name=c.querySelector("[data-filename]").value.trim()||"untitled.txt";const blob=new Blob([c.querySelector("[data-editor]").value],{type:"text/plain;charset=utf-8"});const url=URL.createObjectURL(blob);const a=document.createElement("a");a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);dirty=false;c.querySelector("[data-save-status]").textContent="Saved (download requested)";}
+$$("[data-open]").forEach(b=>b.addEventListener("click",()=>openApp(b.dataset.open)));
+$("#start-button").onclick=()=>startMenu.classList.toggle("hidden");$("#quick-settings").onclick=()=>openApp("settings");
+startMenu.addEventListener("click",e=>{const b=e.target.closest("[data-open]");if(b)openApp(b.dataset.open)});
+const savedAccent=localStorage.getItem("io-accent");if(savedAccent)document.documentElement.style.setProperty("--accent",savedAccent);const savedTone=localStorage.getItem("io-tone");if(savedTone==="red"||savedTone==="purple")document.querySelector(".desktop").style.background=savedTone==="red"?"radial-gradient(ellipse at 70% 42%,#351725,#0a101b 65%)":"radial-gradient(ellipse at 70% 42%,#251b3b,#0a101b 65%)";
+// Static-host update check: fetch the deployed HTML without cache. Never auto-reload while edits are unsaved.
+let reloadedFor="";
+async function checkUpdate(){try{const u=new URL(location.href);u.searchParams.set("_version_check",Date.now());const r=await fetch(u.href,{cache:"no-store",headers:{"Cache-Control":"no-cache"}});if(!r.ok)return;const text=await r.text();const match=text.match(/<meta\\s+name=["']build["']\\s+content=["']([^"']+)["']/i);if(match&&match[1]!==BUILD&&match[1]!==reloadedFor){if(dirty){document.title="Update available — IRON ORPHANS OS";return}reloadedFor=match[1];const key="io-reload-"+match[1];if(sessionStorage.getItem(key))return;sessionStorage.setItem(key,"1");location.reload();}}catch{/* Offline or policy-blocked: keep the current session running. */}}
+setInterval(checkUpdate,45000);
+})();
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="build" content="2026-12-03.1">
+  <meta name="theme-color" content="#080d18">
+  <title>IRON ORPHANS OS</title>
+  <link rel="stylesheet" href="style.css?v=2026-12-03.1">
+  <script defer src="script.js?v=2026-12-03.1"></script>
+</head>
+<body>
+  <div id="boot" class="boot-screen">
+    <div class="boot-mark">IO<span>OS</span></div>
+    <div class="boot-kicker">MOBILE SUIT SYSTEMS / INITIALIZING</div>
+    <div class="boot-line"><i></i></div>
+    <div id="boot-status">Starting core services…</div>
+    <button id="boot-enter" class="primary hidden">Enter system</button>
+  </div>
+
+  <main id="desktop" class="desktop hidden">
+    <div class="wallpaper-grid"></div>
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">IO</span><span>IRON ORPHANS <small>OPERATING SYSTEM</small></span></div>
+      <div class="top-status"><span class="status-dot"></span> SYSTEM ONLINE <span class="top-divider">/</span><span id="top-date">--</span></div>
+      <button class="icon-button" id="quick-settings" title="Settings">⚙</button>
+    </header>
+
+    <section class="dashboard">
+      <div class="hero-panel panel">
+        <div class="panel-label"><span>01 / COMMAND DECK</span><span class="live-tag">LIVE</span></div>
+        <div class="hero-copy">
+          <p class="eyebrow">Tekkadan // Independent system</p>
+          <h1>STAY<br><em>STEEL.</em></h1>
+          <p class="hero-sub">A cockpit-inspired workspace for your everyday missions.</p>
+          <button class="primary" data-open="apps">OPEN APPLICATIONS <span>↗</span></button>
+        </div>
+        <div class="mecha-art" aria-label="Abstract original mecha silhouette">
+          <div class="mecha-halo"></div><div class="mecha-head"></div><div class="mecha-body"></div>
+          <div class="mecha-shoulder left"></div><div class="mecha-shoulder right"></div>
+          <div class="mecha-leg left"></div><div class="mecha-leg right"></div>
+          <div class="mecha-eye"></div>
+        </div>
+        <div class="hero-footer"><span>FIELD UNIT / 001</span><span>ORIGINAL MECHA DISPLAY</span></div>
+      </div>
+
+      <div class="side-stack">
+        <div class="panel clock-panel">
+          <div class="panel-label">LOCAL TIME <span>CHRONO</span></div>
+          <div id="clock" class="clock">00:00</div><div id="date" class="date">Loading date…</div>
+          <div class="clock-rule"><span></span></div><div class="clock-foot">MISSION TIME / LOCAL</div>
+        </div>
+        <div class="panel radar-panel">
+          <div class="panel-label">TACTICAL SCAN <span class="live-tag">ACTIVE</span></div>
+          <div class="radar"><div class="radar-ring r1"></div><div class="radar-ring r2"></div><div class="radar-ring r3"></div><div class="radar-cross"></div><div class="radar-sweep"></div><i class="blip b1"></i><i class="blip b2"></i><i class="blip b3"></i></div>
+          <div class="radar-foot"><span>SECTOR 07</span><span>SCAN: SIMULATED</span></div>
+        </div>
+      </div>
+
+      <div class="panel telemetry-panel">
+        <div class="panel-label">SYSTEM TELEMETRY <span>LOCAL BROWSER</span></div>
+        <div class="telemetry-grid">
+          <div><span class="metric-name">PLATFORM</span><strong id="platform">Browser</strong><small>Environment</small></div>
+          <div><span class="metric-name">DISPLAY</span><strong id="resolution">—</strong><small>Current viewport</small></div>
+          <div><span class="metric-name">MEMORY</span><strong id="memory">Unavailable</strong><small>Browser-reported, if supported</small></div>
+          <div><span class="metric-name">BUILD</span><strong>2026.12.03</strong><small>Static release</small></div>
+        </div>
+      </div>
+      <div class="panel launch-panel">
+        <div class="panel-label">QUICK LAUNCH <span>SELECT A MODULE</span></div>
+        <div class="launch-grid">
+          <button class="app-tile" data-open="files"><span class="tile-icon">▤</span><b>File Deck</b><small>Open local files</small></button>
+          <button class="app-tile" data-open="notes"><span class="tile-icon">✎</span><b>Text Editor</b><small>Create & save</small></button>
+          <button class="app-tile" data-open="calculator"><span class="tile-icon">＋</span><b>Calculator</b><small>Quick calculations</small></button>
+          <button class="app-tile" data-open="media"><span class="tile-icon">▷</span><b>Media Bay</b><small>Audio & video</small></button>
+          <button class="app-tile" data-open="games"><span class="tile-icon">◇</span><b>Game Dock</b><small>Web game links</small></button>
+          <button class="app-tile" data-open="settings"><span class="tile-icon">⚙</span><b>Appearance</b><small>Personalize OS</small></button>
+        </div>
+      </div>
+    </section>
+
+    <nav class="taskbar">
+      <button class="start-button" id="start-button"><span class="brand-mark">IO</span><span>START</span></button>
+      <div class="task-items" id="task-items"></div>
+      <div class="task-right"><span class="task-indicator">● ONLINE</span><span id="task-clock">00:00</span></div>
+    </nav>
+    <div id="start-menu" class="start-menu hidden">
+      <div class="start-heading">MISSION CONTROL <small>APPLICATIONS</small></div>
+      <div class="start-list">
+        <button data-open="files">▤ <span>File Deck</span></button><button data-open="notes">✎ <span>Text Editor</span></button>
+        <button data-open="calculator">＋ <span>Calculator</span></button><button data-open="images">▧ <span>Image Viewer</span></button>
+        <button data-open="media">▷ <span>Media Bay</span></button><button data-open="pdf">▣ <span>PDF Reader</span></button>
+        <button data-open="games">◇ <span>Game Dock</span></button><button data-open="settings">⚙ <span>Appearance</span></button>
+      </div>
+    </div>
+    <div id="windows"></div>
+    <input id="file-input" type="file" multiple hidden>
+  </main>
+</body>
+</html>
